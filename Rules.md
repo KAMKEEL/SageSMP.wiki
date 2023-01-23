@@ -1,0 +1,51 @@
+**----------------------------** (*I stole these :smile: )*
+***Basic Rules***
+
+**1**: Don't Steal
+> This is the most important rule. Simply do not touch or otherwise take anything that is not yours. 
+> Failure to follow this rule will result in a temporary ban from the server.
+
+**2**: Don't Grief
+> Do not grief other people’s builds.
+> Do not trash the landscape (wilderness) (Burning, Lava Towers, etc)
+> Do not attack other players without their permission. Refer to Rule 8 for PVP rules.
+
+**3**: Don't be a jerk 
+> Should be self-explanatory
+
+**4**: No Hacks / No Cheating / Exploiting
+> Do not use X-Rays, duplication, fly hacks, etc.
+> If you'd like to install a custom mod, please ask before you do so to see if its allowed.
+
+**5**: Prohibited Grinders
+> Since this is a modded server and the load to run it is heavy, I  will be banning these **automatic** grinders
+> - Pigmen (Nether Roof Grinder)
+> - Iron Golem
+> - Enderman
+> - Wither
+> This rule exists only to reduce lag and keep the server balanced. We have mods take the time to learn them as there are more efficient and quicker methods!
+
+***Server Rules***
+
+**6**: Territory Rules, Building, Land Claiming
+> - Players may claim territory in the wilderness outside the boundaries of other territories and may enforce their own rules within them as long as they do not interfere with server rules.
+> - Do not build within territory already occupied by other players without their permission. 
+> - Your territory should be a reasonable size in accordance with how big the base you're building is. Do not just claim empty land no for reason
+> - Avoid building too many Redstone and entity-heavy machines too close to each other. This will cause lag that affects the entire server, especially near spawn. Consider dividing them into different regions and spread apart.
+
+**7**: Other Dimensions [Nether, End, Twilight, Deeper & Dark, Bumblezone]
+> - Please refrain from claiming within these areas
+> - It is very discouraged to build above the HEIGHT limit in the Nether
+> - If you plan to make a nether expressway channel try to cooperate with other players to make one network!
+
+**8**: PVP
+> - Spawn-killing is NOT allowed.
+> - PVP is allowed for consented dueling and as a way for groups to enforce their own territory rules.
+> - The excessive, unwarranted usage of PvP will not be allowed to continue.  Do not abuse this rule.
+> - Upon death, the attacker must secure the belongings of the dead and the loser must pay items or service of the agreed amount
+
+**9**: Community
+> Setting up alliances and fun events with the other players on the server is intended to make things
+> interesting! Do not be afraid to rally up, but please refrain from making "super" teams.
+
+**----------------------------**
