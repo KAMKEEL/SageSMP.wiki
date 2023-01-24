@@ -1,4 +1,3 @@
-## Setup:
 In order to play, you must own a **Minecraft: Java Edition Account** and have it migrated to a _Microsoft Account_. Minecraft must also be installed prior to this setup. 
 > [Minecraft Download](https://www.minecraft.net/en-us/download)
 
