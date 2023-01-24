@@ -52,5 +52,6 @@
 #### **10**: Optimize
 > All large creations, farms, and machinery should be designed to be allowed to turn off and not crammed into
 > small chunks. Chunk Loaders will **not** be allowed. All forms of lag machines will result in an immediate ban.
+> This is a server for everyone, not just yourself so be aware of the machines! 🥇 
 
 **----------------------------**
