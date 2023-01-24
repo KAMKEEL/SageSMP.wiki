@@ -1,0 +1,27 @@
+# Getting Started
+
+### Controls
+Once joining SageSMP for the first time, customizing your controls to your liking is suggested. Not all keybinds are needed. Most of them are selectively disabled by default, which is intended as they will not be useful throughout most of your experience.
+
+### Voice Chat
+Voice Chat is present within the SageSMP Modpack. Upon joining the server press the `Voice Chat Gui` Key (default: `G`) and customize your voice capabilities.
+Please keep all voice chats unrecorded and safe for all ears. No forms of spam or irritating noises 🔉 .
+
+![VoiceChat](https://user-images.githubusercontent.com/28842281/214355009-78ee0b9c-1710-4d4b-880f-a57a6a0efe81.png)
+
+### Claiming Land
+Although Griefing/Stealing is prohibited this will provide an extra layer of protection and security to those playing on the server. As of right now ONLY ALLY other players within a party unless you plan to ALWAYS share territory with them. The mod is currently being fixed and allying is a bit buggy. 
+
+_Below you can see what land claims look like on your map. Open map via the map key (default: `M`)_
+
+![LandClaim](https://user-images.githubusercontent.com/28842281/214357785-fc64c29d-e70c-4b2f-b0f8-0a799d49bc35.png)
+
+#### How to Claim Land
+In order to claim land, press this icon via the large map. Located in the `top-left corner`
+
+![ClaimIcon](https://user-images.githubusercontent.com/28842281/214357928-a0587a8d-6571-432f-94cf-c8dff3613c3d.png) 
+
+This will open your claim menu. As a party, you will not gain additional land but only remain at the default `200`. Simply claim by `left-clicking` chunks on the map and `right-clicking` to remove them.
+![ClaimedLand](https://user-images.githubusercontent.com/28842281/214359316-0a025ae0-f3b3-4273-b742-5cab74b98ed8.png)
+
+
