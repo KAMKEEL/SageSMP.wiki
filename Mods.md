@@ -3,20 +3,22 @@
 If you're worried about the mod list being *LARGE*, just pay attention to the *content* chart, it will be the only mods truly effecting performance and gameplay
 
 > *Content*: Effects performance, more content means more objects to load (Rated out of 5 for size)
-> *Visual*: Usually HUD changes or additional to add to your screen (barely effect performance)
-> *Performance*: Mods strictly placed to improve performance on all computers. 
-> *Libraries*: Required by certain mods (Does not effect performance)
+> *Visual*: Usually HUD changes or additions to add to your screen (barely affect performance)
+> *Performance*: Mods are strictly placed to improve performance on all computers. 
+> *Libraries*: Required by certain mods (Does not affect performance)
 
 *note: these mods are not optimized for singleplayer, I've cut a lot of the server-side mods from this list to keep the list smaller* 
 
 ```
-Content [28]:
+Content [30]:
 > Alex's Delight (2)
 > Alex's Mobs (4)
 > Another Furniture Mod (2)
+> Aquamirae (3)
 > Backpacked (1)
 > Biomes O' Plenty (5)
 > Boatload (1)
+> Born in Chaos (2)
 > Buzzier Bees (1)
 > Compat O' Plenty (2)
 > Create (5)
@@ -74,6 +76,7 @@ Libraries [10]:
 > FTB Library
 > GeckoLib
 > Moonlight Lib
+> ObscureAPI
 > TerraBlender
 
 Server-Related [5]:
