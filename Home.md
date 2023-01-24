@@ -17,3 +17,5 @@
     * [How to Update](https://github.com/KAMKEEL/SageSMP/wiki/Setup#update)
 * **[Rules](https://github.com/KAMKEEL/SageSMP/wiki/Rules)**
 * **[Mods](https://github.com/KAMKEEL/SageSMP/wiki/Mods)**
+* **[Progression](https://github.com/KAMKEEL/SageSMP/wiki/Progression)**
+    * [Getting Started](https://github.com/KAMKEEL/SageSMP/wiki/Progression#getting-started)
