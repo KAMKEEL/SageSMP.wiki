@@ -33,7 +33,8 @@
 > - Your territory should be a reasonable size in accordance with how big the base you're building is. Do not just claim empty land no for reason
 > - Avoid building too many Redstone and entity-heavy machines too close to each other. This will cause lag that affects the entire server, especially near spawn. Consider dividing them into different regions and spread apart.
 
-#### **7**: Other Dimensions [Nether, End, Twilight, Deeper & Dark, Bumblezone]
+#### **7**: Other Dimensions 
+[Nether, End, Twilight, Deeper & Dark, Bumblezone]
 > - Please refrain from claiming within these areas
 > - It is very discouraged to build above the HEIGHT limit in the Nether
 > - If you plan to make a nether expressway channel try to cooperate with other players to make one network!
