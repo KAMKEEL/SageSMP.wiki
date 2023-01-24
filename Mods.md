@@ -18,7 +18,6 @@ Content [30]:
 > Backpacked (1)
 > Biomes O' Plenty (5)
 > Boatload (1)
-> Born in Chaos (2)
 > Buzzier Bees (1)
 > Compat O' Plenty (2)
 > Create (5)
