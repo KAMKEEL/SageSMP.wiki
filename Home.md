@@ -6,11 +6,9 @@
 
 --------
 
-#### IP: 
-sagesmp.minecraft.best
+#### IP: **sagesmp.minecraft.best**
 
-#### World Map:  
-[world map link](http://sagesmp.minecraft.best:8123/)
+#### World Map: [map link](http://sagesmp.minecraft.best:8123/)
 
 --------
 
