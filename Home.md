@@ -1,5 +1,3 @@
-# Home
-
 <p align="center">
   <img src="https://github.com/KAMKEEL/SageSMP/raw/main/images/SageSMPLogo.png" width="320" height="180"/>
 </p>
