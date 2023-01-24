@@ -18,3 +18,9 @@ Now press **Play**! The server's IP should already be available within the game!
 **IP**: sagesmp.minecraft.best
 
 # Update
+
+Whenever an update to the mod pack is made. You must make sure you're on the correct version! It's a quick switch to make sure you have the correct mods.
+Simply open the mod pack settings and **Select change version**
+
+![UpdateGif](https://user-images.githubusercontent.com/28842281/214237953-d1b04f22-4a07-4f40-84b6-f312ac712e2c.gif)
+
