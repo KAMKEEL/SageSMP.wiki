@@ -3,12 +3,14 @@
 ### Controls
 Once joining SageSMP for the first time, customizing your controls to your liking is suggested. Not all keybinds are needed. Most of them are selectively disabled by default, which is intended as they will not be useful throughout most of your experience.
 
+----------
 ### Voice Chat
 Voice Chat is present within the SageSMP Modpack. Upon joining the server press the `Voice Chat Gui` Key (default: `G`) and customize your voice capabilities.
 Please keep all voice chats unrecorded and safe for all ears. No forms of spam or irritating noises 🔉 .
 
 ![VoiceChat](https://user-images.githubusercontent.com/28842281/214355009-78ee0b9c-1710-4d4b-880f-a57a6a0efe81.png)
 
+----------
 ### Claiming Land
 Although Griefing/Stealing is prohibited this will provide an extra layer of protection and security to those playing on the server. As of right now ONLY ALLY other players within a party unless you plan to ALWAYS share territory with them. The mod is currently being fixed and allying is a bit buggy. 
 
@@ -26,4 +28,10 @@ This will open your claim menu. As a party, you will not gain additional land bu
 
 ![ClaimedLand](https://user-images.githubusercontent.com/28842281/214359316-0a025ae0-f3b3-4273-b742-5cab74b98ed8.png)
 
+----------
+### Party
+A party allows you to claim land with other players having full access to it. _AS OF NOW DO NOT ALLY PLAYERS OR OTHER TEAMS_ this feature is **BROKEN**. An announcement will be made when it is corrected! However, once you join a player's team both your territories will be MERGED, but not combined. As a team, you will still only have a total of `200` claims! Press the `Open Teams GUI` key from FTB Teams to access the team menu. (Default `.`)
+
+From this menu, you can create a team to invite players to. If you do not plan on having a direct team, then don't worry, you can still claim land as an individual without a team!
+![TeamGUI](https://user-images.githubusercontent.com/28842281/214361896-f1975c61-e577-47b0-bc8c-f2bc485a2b80.png)
 
