@@ -16,3 +16,5 @@ Ensure that  **Allow content management for this profile**: `UNCHECKED`. **DISAB
  
 Now press **Play**! The server's IP should already be available within the game!
 **IP**: sagesmp.minecraft.best
+
+# Update
