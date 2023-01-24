@@ -13,6 +13,7 @@
 --------
 
 ### **Table of Contents:**
-- **[Setup](https://github.com/KAMKEEL/SageSMP/wiki/Setup)**
-- **[Rules](https://github.com/KAMKEEL/SageSMP/wiki/Rules)**
-- **[Mods](https://github.com/KAMKEEL/SageSMP/wiki/Mods)**
+* **[Setup](https://github.com/KAMKEEL/SageSMP/wiki/Setup)**
+    * [How to Update](https://github.com/KAMKEEL/SageSMP/wiki/Setup#update)
+* **[Rules](https://github.com/KAMKEEL/SageSMP/wiki/Rules)**
+* **[Mods](https://github.com/KAMKEEL/SageSMP/wiki/Mods)**
