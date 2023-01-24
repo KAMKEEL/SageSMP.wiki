@@ -49,4 +49,8 @@
 > Setting up alliances and fun events with the other players on the server is intended to make things
 > interesting! Do not be afraid to rally up, but please refrain from making "super" teams.
 
+#### **10**: Optimize
+> All large creations, farms, and machinery should be designed to be allowed to turn off and not crammed into
+> small chunks. Chunk Loaders will **not** be allowed. All forms of lag machines will result in an immediate ban.
+
 **----------------------------**
