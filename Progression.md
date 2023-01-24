@@ -21,7 +21,9 @@ In order to claim land, press this icon via the large map. Located in the `top-l
 
 ![ClaimIcon](https://user-images.githubusercontent.com/28842281/214357928-a0587a8d-6571-432f-94cf-c8dff3613c3d.png) 
 
-This will open your claim menu. As a party, you will not gain additional land but only remain at the default `200`. Simply claim by `left-clicking` chunks on the map and `right-clicking` to remove them.
+This will open your claim menu. As a party, you will not gain additional land but only remain at the default `200`. Simply claim by `left-clicking` chunks on the map and `right-clicking` to remove them. Remember to follow the claiming guidelines when claiming territory. 
+[Claiming Guidelines Here!](https://github.com/KAMKEEL/SageSMP/wiki/Rules#6-territory-rules-building-land-claiming)
+
 ![ClaimedLand](https://user-images.githubusercontent.com/28842281/214359316-0a025ae0-f3b3-4273-b742-5cab74b98ed8.png)
 
 
