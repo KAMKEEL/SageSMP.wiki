@@ -10,7 +10,7 @@ If you're worried about the mod list being *LARGE*, just pay attention to the *c
 *note: these mods are not optimized for singleplayer, I've cut a lot of the server-side mods from this list to keep the list smaller* 
 
 ```
-Content [30]:
+Content:
 > Alex's Delight (2)
 > Alex's Mobs (4)
 > Another Furniture Mod (2)
@@ -30,7 +30,11 @@ Content [30]:
 > Endergetic Expansion (4) [NOT ADDED]
 > Farmer's Delight (4)
 > Farmer's Respite (3)
-> Friends&Foes (3)
+> Friends&Foes (2)
+> Infernal Expansion (4)
+> L_Ender's Cataclysm (3)
+> Mob Compack (1)
+> Naturalist (3)
 > Night Lights (1)
 > Nyf's Spiders (1)
 > Quark (3)
@@ -41,18 +45,20 @@ Content [30]:
 > Twilight Forest (4) (Dimension)
 > Woodworks (2)
 
-Visual Change [9]:
+Visual Change:
 > AppleSkin
 > Enchantment Description
 > Farsight
 > Jade
 > Just Enough Items [JEI]
+> Neko's Enchanted Books
+> Polymorph 
 > Rubidium Dynamic Lights
 > Rubidium Extras
 > Oculus [Optional Shaders]
 > SkinLayers3D
 
-Performance [11]:
+Performance:
 > Canary [Tick Control]
 > Entity Collisions FPS Fix
 > Entity Culling
@@ -65,7 +71,7 @@ Performance [11]:
 > Saturn [Memory]
 > Smooth Boot [Faster Load Time]
 
-Libraries [10]:
+Libraries:
 > Architectury API
 > AutoRegLib
 > Balm
