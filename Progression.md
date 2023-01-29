@@ -30,8 +30,15 @@ This will open your claim menu. As a party, you will not gain additional land bu
 
 ----------
 ### Party
-A party allows you to claim land with other players having full access to it. _AS OF NOW DO NOT ALLY PLAYERS OR OTHER TEAMS_ this feature is **BROKEN**. An announcement will be made when it is corrected! However, once you join a player's team both your territories will be MERGED, but not combined. As a team, you will still only have a total of `200` claims! Press the `Open Teams GUI` key from FTB Teams to access the team menu. (Default `.`)
+A party allows you to claim land with other players having full access to it. Once you join a player's team, your territories will be MERGED, but not combined. As a team, you will still only have a total of `200` claims! 
+Press the `Open Teams GUI` key from FTB Teams to access the team menu. (Default `.`) (Or the button in the top left of the inventory)
 
-From this menu, you can create a team to invite players to. If you do not plan on having a direct team, then don't worry, you can still claim land as an individual without a team!
+From this menu, you can create a team to invite players to. If you do not plan on having a direct team, then don't worry, you can still claim the land as an individual without a team! You are ONLY able to **ally **if you have a team. So I suggest everyone make their own TEAM even if they're solo.
+
+You may also promote people in your party to **Officer** allowing them to claim, unclaim and ally/unally individual players.
+
 ![TeamGUI](https://user-images.githubusercontent.com/28842281/214361896-f1975c61-e577-47b0-bc8c-f2bc485a2b80.png)
 
+You may also customize the permissions of an allied player by hitting the `GEAR` symbol in the top-right of the party menu.
+
+![Teams](https://user-images.githubusercontent.com/28842281/215297333-fc012033-9eb6-4eef-842a-4ae7a1e8f03e.png)
