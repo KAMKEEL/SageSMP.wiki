@@ -59,7 +59,7 @@ There are a few areas that I would deem extremely high-profile for bases. High p
 > Ominous Woods [Everything Undead]
 ```
 
-Some of the best base spots in terms of the biome that I've seen. (In **DECREASING **order)
+Some of the best base spots in terms of the biome that I've seen. (In **DECREASING** forder)
 ```
 > BEST: Orchard
 > Field
