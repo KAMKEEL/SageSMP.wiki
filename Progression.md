@@ -42,3 +42,32 @@ You may also promote people in your party to **Officer** allowing them to claim,
 You may also customize the permissions of an allied player by hitting the `GEAR` symbol in the top-right of the party menu.
 
 ![Teams](https://user-images.githubusercontent.com/28842281/215297333-fc012033-9eb6-4eef-842a-4ae7a1e8f03e.png)
+
+----------
+# Tips & Tricks
+
+### Base Locations
+There are a few areas that I would deem extremely high-profile for bases. High profiles mean a high density of dangerous mobs will spawn such as Tigers, Komodos, Mosquitos, Creeper Swams, Dead Beards, etc. Now, this list isn't final, but if your base is located in any of these regions you have been warned! This will go in **DECREASING** order of Danger.
+```
+> WORST: Sky Base [Due to the destructive nature of Raids/Curses]
+> Mushroom Biome [All Corrupt Shroom Exploding Creatures]
+> Cherry Blossom Grove [Tiger Heaven]
+> Frozen Ocean [Aquamirae Boss Mobs and Ice Mobs]
+> Jungle [Komodo, Anacondas, Mosquitos]
+> Ocean [Skelewag, Orcas, Whales, Anglers]
+> Rainforests [Crocodiles, Mosquitos]
+> Ominous Woods [Everything Undead]
+```
+
+Some of the best base spots in terms of the biome that I've seen. (In **DECREASING **order)
+```
+> BEST: Orchard
+> Field
+> Clover Patch
+> Pumpkin Patch
+> Stoney Shore/Field
+> Shrubland/Scrubland
+> MOST FORESTs
+> Prarie
+> Tunda/Snow Plains
+```
