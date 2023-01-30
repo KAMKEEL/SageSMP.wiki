@@ -44,7 +44,18 @@ You may also customize the permissions of an allied player by hitting the `GEAR`
 ![Teams](https://user-images.githubusercontent.com/28842281/215297333-fc012033-9eb6-4eef-842a-4ae7a1e8f03e.png)
 
 ----------
-# Tips & Tricks
+### Useful Commands
+There are a few commands available on the server to make travel and setup easier. All teleport commands have a 5-minute cooldown.
+```
+/home - Warps you to your home
+/sethome - Sets your home location
+/spawn - Teleports you to spawn
+/tpa PLAYER_NAME - Requests to teleport to a player
+/tpahere PLAYER_NAME - Requests a player to teleport to you
+/trashcan - Opens a trashcan to dispose of items
+```
+----------
+# Improving Gameplay
 
 ### Base Locations
 There are a few areas that I would deem extremely high-profile for bases. High profiles mean a high density of dangerous mobs will spawn such as Tigers, Komodos, Mosquitos, Creeper Swams, Dead Beards, etc. Now, this list isn't final, but if your base is located in any of these regions you have been warned! This will go in **DECREASING** order of Danger.
@@ -71,7 +82,7 @@ Some of the best base spots in terms of the biome that I've seen. (In **DECREASI
 > Prarie
 > Tunda/Snow Plains
 ```
-
+----------
 ### Food
 This modpack is designed to be challenging and fun. You may want to take advantage of some of the mods to make the transition as easy as possible. Therefore, investing in Farmer's Delight may be a good option. Making nourishing foods allows your hunger and saturation to last for nearly 3 minutes.
 To begin you'll want to acquire 5 PRIMARY and important items.
@@ -85,3 +96,63 @@ To begin you'll want to acquire 5 PRIMARY and important items.
 ![2023-01-30_14 10 29](https://user-images.githubusercontent.com/28842281/215573381-0ab6f9f5-f6b6-4f24-88eb-1dc284a75e7f.png)
 
 These 5 items will allow you to cook basically everything this mod has to offer. Look for chopped variations of your foods like `cabbage leaf` or `pumpkin slices`. These feeds essentially allow you to multiply your supplies while cooking to make more. It requires such little effort.
+
+----------
+### Backpacks & Bundles
+A backpack is quite essential in a modpack. It makes life tremendously easier when exploring and keeping your inventory less cluttered.
+In order to build a backpack you'll need to acquire `string`, `rabbit hide`, and an `iron ingot`.
+
+![Recipe](https://user-images.githubusercontent.com/28842281/215577948-b55489b0-ef97-448c-ad23-e73895551fa4.png)
+
+If you're struggling with finding rabbits, head into the Twilight and search in any of the Forest Biomes for **Dwarf Rabbits**. Check the Dimensions Tips to see how to enter the Twilight.
+
+Once you've acquired a backpack, place it in the backpack slot in your inventory and press the `Backpacked Key` (Default `B`) to open it!
+
+![Backpack](https://user-images.githubusercontent.com/28842281/215578545-3586c876-4054-4c56-99cf-fdd605433e07.png)
+
+----------
+# Game Progression
+### Dimensions
+As of right now, there are 5 dimensions, not including the Overworld. `Nether, End, Bumblezone, Twilight, Otherside`
+In terms of difficulty (**INCREASING**):
+```
+> Bumblezone
+> Twilight (Bosses)
+> Nether
+> End
+> Otherside
+```
+----------
+#### Bumblezone 
+The Bumblezone is the easiest and earliest dimension to access. It can provide lots of honey, materials, unique weapons, armor, and shields that can make your gameplay more manageable. 
+
+![2023-01-30_15 23 55](https://user-images.githubusercontent.com/28842281/215587164-d5e3c38d-de2b-4dec-83c1-00f6b9da121b.png)
+
+There are two ways to access the Bumblezone Dimension. You must force your way into a Bee Nest by either `PISTON` or `ENDERPEARL`.
+
+![2023-01-30_15 20 40](https://user-images.githubusercontent.com/28842281/215587174-b14db07c-0f06-43d9-ad18-4240af811a9c.png)
+
+Once inside, you'll come across different forms of Bees, chests, and loot. Tons of Honey and Wax. It also includes weird structures to explore including Spider Nests, Beehemoth Hives, and a Queen Bee to find and do quests for. Doing quests for the Queen will yield rewards such as totems, golden apples, and diamonds! Be careful not to trigger the hive as all the bees will come after you if you do!
+
+In order to `EXIT` the Bumblezone, simply DIG all the way down or up out of the HIVE!
+
+----------
+#### Twilight
+The Twilight is the closest dimension in comparison to the Overworld. It is rich with bosses and various forms of weapons and armor that surpass typical iron and sometimes even diamond. There are unique items such as `CHARMS` to help you preserve your items on death.
+
+In order to `ENTER` the Twilight you must build a 2x2 water patch and surround it with water. Then simply drop a diamond into the pool! 
+
+![2023-01-30_15 29 39](https://user-images.githubusercontent.com/28842281/215588196-ec80ed6a-95fc-4e32-86cd-2c84bc7f0062.png)
+
+Once in the Twilight, you'll encounter a few different biomes and locations. If you enter a biome that gives you a hazy effect, poison or particles it means you `DO NOT` have the requirements to enter that region. To unlock different biomes and regions you'll need to defeat the bosses! Some of these bosses are best done with friends and in Iron+ Gear. [Twilight Bosses](https://ftb.fandom.com/wiki/Twilight_Forest_Progression)
+
+However, in the Twilight you can find these PERFECTLY dome-shaped hills known as Ore Mines. Mine down into the hills and you'll find plenty of safe IRON, COPPER, GOLD, COAL, and sometimes REDSTONE and DIAMOND to mine. This is also where you can find chests and charms. Be warned, there will always be monsters and creatures in these mines so clear it out slowly, break the spawners, and light up the area. 
+
+![2023-01-30_15 36 12](https://user-images.githubusercontent.com/28842281/215589370-eb969dd9-62aa-45d9-a3b7-c5f67c7aaea9.png)
+
+To leave the Twilight, simply head back to your portal. 
+
+`NOTE`: Beds do work in this dimension for setting spawn points, so take them with you if you have a `home` set at your base!
+
+----------
+#### MORE TO COME
