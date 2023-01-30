@@ -43,15 +43,41 @@
 > - Spawn-killing is NOT allowed.
 > - PVP is allowed for consented dueling and as a way for groups to enforce their own territory rules.
 > - The excessive, unwarranted usage of PvP will not be allowed to continue.  Do not abuse this rule.
-> - Upon death, the attacker must secure the belongings of the dead and the loser must pay items or service of the agreed amount
+> - Upon death, the attacker must secure the belongings of the dead and the loser must pay items or services of the agreed amount
 
-#### **9**: Community
+#### **9**: PVE
+> Do not DISCONNECT intentionally against another mob. This spams the console with errors and if this is continued
+> I will have no choice but to implement a Combat Logging system to punish those who do. Also, try NOT to TELEPORT during
+> mid-combat [Try to block in, up, or run away to be safe and then teleport. This will disconnect the mob's pathfinding AI).
+> This is still allowed, but I've only added teleporting as of convenience, not for the sake of the mod pack.
+
+#### **10**: Community
 > Setting up alliances and fun events with the other players on the server is intended to make things
 > interesting! Do not be afraid to rally up, but please refrain from making "super" teams.
 
-#### **10**: Optimize
+#### **11**: Optimize
 > All large creations, farms, and machinery should be designed to be allowed to turn off and not crammed into
 > small chunks. Chunk Loaders will **not** be allowed. All forms of lag machines will result in an immediate ban.
 > This is a server for everyone, not just yourself so be aware of the machines! 🥇 
+> If you are informed your machine is too laggy or to _tone_ it down, please listen.
+
+### ***Create [Mod] Rules***
+
+#### **12**: Maintenance
+> If a lot of machines at your base are running and your equipment is sufficient enough
+> Please design your machines to be allowed to POWER off. This prevents full chest throttling and ticking
+> entity errors.
+
+#### **13**: World Eaters
+> Any form of world eater or devouring machine must be built **SMALL** and **DISCRETE**
+> Do not make giant craters in the world. If world-eaters are made, only **vertical** ones will be allowed.
+> They should be _**aimed**_ to be used under the ocean surface for as little map altering as possible.
+> **MAX SIZE**: 8 x 8
+
+#### **14**: Schematic Cannon
+> As of now and unless informed otherwise the Schematic Cannon is prohibited due to its buggy
+> and dangerous level in terms of crashing. Do not use this block until issues with it have
+> been cleared and these rules have been changed.
+
 
 **----------------------------**
