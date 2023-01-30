@@ -71,3 +71,17 @@ Some of the best base spots in terms of the biome that I've seen. (In **DECREASI
 > Prarie
 > Tunda/Snow Plains
 ```
+
+### Food
+This modpack is designed to be challenging and fun. You may want to take advantage of some of the mods to make the transition as easy as possible. Therefore, investing in Farmer's Delight may be a good option. Making nourishing foods allows your hunger and saturation to last for nearly 3 minutes.
+To begin you'll want to acquire 5 PRIMARY and important items.
+```
+> Knife
+> Cutting Board
+> Stove
+> Skillet
+> Cooking Pot
+```
+![2023-01-30_14 10 29](https://user-images.githubusercontent.com/28842281/215573381-0ab6f9f5-f6b6-4f24-88eb-1dc284a75e7f.png)
+
+These 5 items will allow you to cook basically everything this mod has to offer. Look for chopped variations of your foods like `cabbage leaf` or `pumpkin slices`. These feeds essentially allow you to multiply your supplies while cooking to make more. It requires such little effort.
