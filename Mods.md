@@ -82,15 +82,16 @@ Libraries:
 > GeckoLib
 > Moonlight Lib
 > ObscureAPI
+> Rhino
 > TerraBlender
 
 Server-Related [5]:
 > Default Options
 > FTB Chunks
 > FTB Teams
+> KubeJS
 > Simple Voice Chat
 > WatchDog
-> KubeJS
 ```
 
 **----------------------------**
