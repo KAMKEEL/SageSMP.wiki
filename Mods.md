@@ -90,6 +90,7 @@ Server-Related [5]:
 > FTB Teams
 > Simple Voice Chat
 > WatchDog
+> KubeJS
 ```
 
 **----------------------------**
