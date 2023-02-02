@@ -48,7 +48,7 @@ You may alter the `Memory Settings` within the Modpack. [4096 (4GB) or greater i
 
 ![Memory](https://user-images.githubusercontent.com/28842281/216446617-e554dcac-b494-4bea-971b-12cc2310dfe4.png)
 
-## Prism Update - Advanced Launcher
+### Prism Update - Advanced Launcher
 Select the mod pack, then click the "*Edit*", then select `CurseForge`. From here select the latest version of the mod pack and then hit `Update Pack`
 
 ![update](https://user-images.githubusercontent.com/28842281/216447268-e599dfeb-e8ee-41b0-a020-1550ad2daf8d.png)
