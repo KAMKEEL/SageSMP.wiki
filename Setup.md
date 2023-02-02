@@ -4,7 +4,7 @@ In order to play, you must own a **Minecraft: Java Edition Account** and have it
 The setup to join the server is extremely simple, you'll need to download the **CurseForge Client** and **Install** the SageSMP Modpack. 
 > **Client**: [CurseForge Client](https://download.curseforge.com/#download-options)
 
-After, select *Minecraft* and then in the "Search for modpacks", find "**Sage SMP**" (by **KAMKEEL**) and install it. From there, enlarge the modpack and click the "*three dots*" next to the *Play Button* and select *Profile Options*
+After, select *Minecraft* and then in the "Search for modpacks", find "**Sage SMP**" (by **KAMKEEL**) and install it. From there head back to `My Modpacks` and enlarge the modpack, then click the "*three dots*" next to the *Play Button* and select *Profile Options*
 > **DO NOT EDIT, CHANGE or ADD MODS** to this pack. **Additional Texture packs must be approved**
 
 ![GIFOK](https://user-images.githubusercontent.com/28842281/214209468-88aad570-fa58-4391-8ec2-f8736cda26cf.gif)
