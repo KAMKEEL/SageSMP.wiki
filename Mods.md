@@ -48,10 +48,12 @@ Content:
 Visual Change:
 > AppleSkin
 > Enchantment Description
+> FancyMenu
 > Farsight
 > Jade
 > Just Enough Items [JEI]
 > Neko's Enchanted Books
+> Personality
 > Polymorph 
 > Rubidium Dynamic Lights
 > Rubidium Extras
@@ -65,6 +67,7 @@ Performance:
 > Fastload
 > FerriteCore
 > FPS Reducer
+> It Shall Not Tick
 > LazyDFU
 > Pluto
 > Rubidium [Lighting]
@@ -80,6 +83,7 @@ Libraries:
 > Citadel
 > FTB Library
 > GeckoLib
+> Konkrete Library
 > Moonlight Lib
 > ObscureAPI
 > Rhino
