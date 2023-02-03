@@ -1,5 +1,5 @@
 # Setup Information
-Current Server Version: `1.4`
+Current Server Version: `1.5`
 
 ## CurseForge Setup
 > Mac will not be able to voice chat using CurseForge Launcher, the advanced launcher must be used.
