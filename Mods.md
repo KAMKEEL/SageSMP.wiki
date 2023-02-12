@@ -18,20 +18,24 @@ Content:
 > Backpacked (1)
 > Biomes O' Plenty (5)
 > Boatload (1)
+> Brutal Bosses (2)
 > Buzzier Bees (1)
+> Bygone Nether (2)
 > Compat O' Plenty (2)
 > Create (5)
+> Create Deco (1)
 > Creatures and Beasts (1)
 > Creeper Overhaul (1)
 > Critters and Companions (1)
 > Dark Paintings (1)
 > Deeper and Darker (4) (Dimension)
 > Ecologics (3)
-> Endergetic Expansion (4) [NOT ADDED]
 > Farmer's Delight (4)
 > Farmer's Respite (3)
 > Friends&Foes (2)
 > Infernal Expansion (4)
+> Integrated Dungeons & Structures
+> It Takes a Pillage (2)
 > L_Ender's Cataclysm (3)
 > Mob Compack (1)
 > Naturalist (3)
@@ -39,6 +43,7 @@ Content:
 > Nyf's Spiders (1)
 > Quark (3)
 > Rotten Creatures (2)
+> Savage and Ravage (2)
 > Snail Mail (1)
 > Supplementaries (2)
 > The Bumblezone (3) (Dimension)
@@ -47,6 +52,7 @@ Content:
 
 Visual Change:
 > AppleSkin
+> CraftPresence
 > Enchantment Description
 > FancyMenu
 > Farsight
@@ -61,6 +67,7 @@ Visual Change:
 > SkinLayers3D
 
 Performance:
+> Better FPS
 > Canary [Tick Control]
 > Entity Collisions FPS Fix
 > Entity Culling
