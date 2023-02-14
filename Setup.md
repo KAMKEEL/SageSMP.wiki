@@ -53,9 +53,9 @@ After, select *Add Instance*
 
 ![Add Instance](https://user-images.githubusercontent.com/28842281/216723564-78339350-e8e9-4e43-9680-0fe8db3cd1e1.png)
 
-Then select `Import from Zip` and hit `Browse`. Find the `SageSMP` file you downloaded and select that! Then hit `OK` at the bottom.
+Then select `CurseForge`. Search `KAMKEEL` and select `SageSMP` on the latest version. Then hit `OK` at the bottom.
 
-![import](https://user-images.githubusercontent.com/28842281/216723961-d25a11ed-2d53-4f59-aab3-dcc8a36cee7f.png)
+![SearchCurse](https://user-images.githubusercontent.com/28842281/218885404-eb809b8d-c9ac-455f-bbf5-dd42161c954b.png)
 
 Most likely you will have `BLOCKED MODS`. To resolve this, simply click the link for each individual file. You do not need to open these files, just let them download. Your Mac should begin to locate them automatically in your downloads folder. Make sure to try to scroll down in that tiny box to ensure you get all of them!
 
@@ -84,3 +84,7 @@ You may alter the `Memory Settings` within the Modpack [4096 (4GB) or greater is
 
 ![Memory](https://user-images.githubusercontent.com/28842281/216446617-e554dcac-b494-4bea-971b-12cc2310dfe4.png)
 ---- 
+
+## Prism Update - Mac
+> Repeat the steps for installation and you will be prompted with `Update existing instance`. You likely will not have to edit the `SETTINGS` of this pack. Just repeat the installation.
+![UpdateExisting](https://user-images.githubusercontent.com/28842281/218885873-6796dba2-2a60-470a-a6ff-28fd99a9d672.png)
