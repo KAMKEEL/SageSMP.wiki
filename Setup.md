@@ -66,7 +66,7 @@ Once you has resolved all your incomplete mods, hit `OK`.
 After select the mod pack, then click the `*Edit*` on the right side.
 > **DO NOT EDIT, CHANGE, or ADD MODS** to this pack. **Additional Texture packs must be approved**
 
-Now Head to `Settings`
+Now Head to `Settings` -- This will only need to be done once, DO NOT do this if you are `UPDATING` the pack.
 You will notice a checkbox named `Java Installation`. Check that, then click `Auto-Detect`.
 Select any form of Java Version that starts with `17.X.X`
 
