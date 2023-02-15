@@ -1,5 +1,5 @@
 # Setup Information
-Current Server Version: `1.5`
+Current Server Version: `1.6`
 
 ## CurseForge Setup
 > Mac will not be able to voice chat using CurseForge Launcher, the advanced launcher must be used.
@@ -85,6 +85,6 @@ You may alter the `Memory Settings` within the Modpack [4096 (4GB) or greater is
 ![Memory](https://user-images.githubusercontent.com/28842281/216446617-e554dcac-b494-4bea-971b-12cc2310dfe4.png)
 ---- 
 
-## Prism Update - Mac
+### Prism Update - Mac
 > Repeat the steps for installation and you will be prompted with `Update existing instance`. You likely will not have to edit the `SETTINGS` of this pack. Just repeat the installation.
 ![UpdateExisting](https://user-images.githubusercontent.com/28842281/218885873-6796dba2-2a60-470a-a6ff-28fd99a9d672.png)
