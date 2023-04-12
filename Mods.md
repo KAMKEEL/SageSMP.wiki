@@ -33,6 +33,7 @@ Content:
 > Farmer's Delight (4)
 > Farmer's Respite (3)
 > Friends&Foes (2)
+> Illage and Spillage (2)
 > Infernal Expansion (4)
 > Integrated Dungeons & Structures
 > It Takes a Pillage (2)
